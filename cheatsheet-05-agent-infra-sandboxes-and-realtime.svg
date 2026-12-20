@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="270" viewBox="0 0 1480 270" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<rect width="1480" height="80" fill="#581c87"/>
+<text x="30" y="50" font-size="30" font-weight="700" fill="white">05 - Agent Infra, Sandboxes &amp; Realtime</text>
+<text x="30" y="74" font-size="14" fill="#cbd5e1">3 concepts | P0 — Core Architect | 05-agent-infra-sandboxes-and-realtime</text>
+<rect x="30" y="110" width="460" height="110" rx="10" fill="#e9d5ff" stroke="#581c87" stroke-width="1.5"/>
+<rect x="30" y="110" width="46" height="110" rx="10" fill="#581c87"/>
+<text x="53" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">01</text>
+<text x="88" y="148" font-size="15" font-weight="700" fill="#0f172a">A2A Federation, Delegated Identity &amp; Commerc...</text>
+<text x="88" y="174" font-size="12" fill="#334155">Multi-vendor A2A queues/webhooks, ACP/ANP, OAuth 2.1 token e...</text>
+<rect x="510" y="110" width="460" height="110" rx="10" fill="#e9d5ff" stroke="#581c87" stroke-width="1.5"/>
+<rect x="510" y="110" width="46" height="110" rx="10" fill="#581c87"/>
+<text x="533" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">02</text>
+<text x="568" y="148" font-size="15" font-weight="700" fill="#0f172a">Durable Execution &amp; Sandbox Isolation Intern...</text>
+<text x="568" y="174" font-size="12" fill="#334155">Firecracker/gVisor/Kata/WASM, warm snapshot pools, egress pr...</text>
+<rect x="990" y="110" width="460" height="110" rx="10" fill="#e9d5ff" stroke="#581c87" stroke-width="1.5"/>
+<rect x="990" y="110" width="46" height="110" rx="10" fill="#581c87"/>
+<text x="1013" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">03</text>
+<text x="1048" y="148" font-size="15" font-weight="700" fill="#0f172a">Full-Duplex Audio &amp; Telephony Architecture</text>
+<text x="1048" y="174" font-size="12" fill="#334155">S2S &amp; cascaded media infra, codecs, SFU/WebRTC, SIP trunking...</text>
+</svg>

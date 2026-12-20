@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="400" viewBox="0 0 1480 400" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<rect width="1480" height="80" fill="#0c4a6e"/>
+<text x="30" y="50" font-size="30" font-weight="700" fill="white">02 - Retrieval &amp; Search at Scale</text>
+<text x="30" y="74" font-size="14" fill="#cbd5e1">4 concepts | P0 — Core Architect | 02-retrieval-and-search-at-scale</text>
+<rect x="30" y="110" width="460" height="110" rx="10" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+<rect x="30" y="110" width="46" height="110" rx="10" fill="#0c4a6e"/>
+<text x="53" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">01</text>
+<text x="88" y="148" font-size="15" font-weight="700" fill="#0f172a">Distributed ANN, DiskANN &amp; Filtered Search</text>
+<text x="88" y="174" font-size="12" fill="#334155">DiskANN/Vamana SSD graphs, ScaNN, sharding, tombstones/compa...</text>
+<rect x="510" y="110" width="460" height="110" rx="10" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+<rect x="510" y="110" width="46" height="110" rx="10" fill="#0c4a6e"/>
+<text x="533" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">02</text>
+<text x="568" y="148" font-size="15" font-weight="700" fill="#0f172a">Late Interaction, SPLADE &amp; Visual RAG</text>
+<text x="568" y="174" font-size="12" fill="#334155">ColBERT/MaxSim &amp; PLAID compression, Matryoshka (MRL) funnels...</text>
+<rect x="990" y="110" width="460" height="110" rx="10" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+<rect x="990" y="110" width="46" height="110" rx="10" fill="#0c4a6e"/>
+<text x="1013" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">03</text>
+<text x="1048" y="148" font-size="15" font-weight="700" fill="#0f172a">Distributed Search Engines &amp; LTR</text>
+<text x="1048" y="174" font-size="12" fill="#334155">Sharded inverted indexes (ES/OpenSearch/Vespa), scatter-gath...</text>
+<rect x="30" y="240" width="460" height="110" rx="10" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+<rect x="30" y="240" width="46" height="110" rx="10" fill="#0c4a6e"/>
+<text x="53" y="301.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">04</text>
+<text x="88" y="278" font-size="15" font-weight="700" fill="#0f172a">Multi-Tenant RAG Isolation &amp; CDC Freshness</text>
+<text x="88" y="304" font-size="12" fill="#334155">Silo/bridge/pool tenancy, ReBAC/Zanzibar pre-filtering, CDC ...</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="270" viewBox="0 0 1480 270" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<rect width="1480" height="80" fill="#7f1d1d"/>
+<text x="30" y="50" font-size="30" font-weight="700" fill="white">06 - Statistical Evals, Security &amp; Governance</text>
+<text x="30" y="74" font-size="14" fill="#cbd5e1">3 concepts | P0 — Core Architect | 06-statistical-evals-security-and-governance</text>
+<rect x="30" y="110" width="460" height="110" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="30" y="110" width="46" height="110" rx="10" fill="#7f1d1d"/>
+<text x="53" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">01</text>
+<text x="88" y="148" font-size="15" font-weight="700" fill="#0f172a">Online Experimentation, Calibration &amp; Fairne...</text>
+<text x="88" y="174" font-size="12" fill="#334155">A/B &amp; interleaving, power math, ECE/Platt/isotonic calibrati...</text>
+<rect x="510" y="110" width="460" height="110" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="510" y="110" width="46" height="110" rx="10" fill="#7f1d1d"/>
+<text x="533" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">02</text>
+<text x="568" y="148" font-size="15" font-weight="700" fill="#0f172a">OWASP Agentic Top 10 &amp; MITRE ATLAS Architect...</text>
+<text x="568" y="174" font-size="12" fill="#334155">ASI01-ASI10 &amp; MITRE ATLAS threat modeling, supply-chain/memo...</text>
+<rect x="990" y="110" width="460" height="110" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="990" y="110" width="46" height="110" rx="10" fill="#7f1d1d"/>
+<text x="1013" y="171.0" font-size="18" font-weight="700" fill="white" text-anchor="middle">03</text>
+<text x="1048" y="148" font-size="15" font-weight="700" fill="#0f172a">Enterprise AI Governance &amp; Provenance Archit...</text>
+<text x="1048" y="174" font-size="12" fill="#334155">ISO/IEC 42001, EU AI Act high-risk logs, NIST AI RMF, C2PA p...</text>
+</svg>
